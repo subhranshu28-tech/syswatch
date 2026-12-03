@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+data/
+config.json
+*.sqlite
+*.db
+.env
+.DS_Store
+*.log
+!tests/fixtures/*.log
+snapshot.json

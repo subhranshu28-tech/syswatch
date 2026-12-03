@@ -1,0 +1,33 @@
+{
+  "interval": 30,
+  "alert_path": "data/alerts.jsonl",
+  "checks": [
+    {
+      "name": "local_health",
+      "kind": "http",
+      "url": "http://127.0.0.1:8765/health",
+      "timeout": 2,
+      "expected_status": 200
+    },
+    {
+      "name": "disk_root",
+      "kind": "disk",
+      "path": "/",
+      "max_percent": 85
+    },
+    {
+      "name": "python_process",
+      "kind": "process",
+      "match": "python3",
+      "exact": false
+    },
+    {
+      "name": "app_log_errors",
+      "kind": "log",
+      "path": "data/app.log",
+      "pattern": "(?i)\\b(error|fatal|critical)\\b",
+      "window": 200,
+      "max_rate": 0.05
+    }
+  ]
+}
