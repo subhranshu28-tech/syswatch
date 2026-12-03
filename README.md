@@ -43,3 +43,14 @@ MIT
 <p align="center">
   <sub>⚡ Built as part of a portfolio of real-world projects across Full-Stack, AI/Data, Mobile, and Systems</sub>
 </p>
+
+## 🚀 How to Run
+
+### Start the Application
+python3 main.py  # runs the CLI monitor checks
+
+### Seed/Initialize Data
+python3 main.py --config config.example.json  # with example config
+
+### Run Tests
+python3 -m pytest test/  # runs unit tests for CLI checks
